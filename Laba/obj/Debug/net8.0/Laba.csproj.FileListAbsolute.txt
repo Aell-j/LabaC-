@@ -1,0 +1,14 @@
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\bin\Debug\net8.0\Laba.exe
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\bin\Debug\net8.0\Laba.deps.json
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\bin\Debug\net8.0\Laba.runtimeconfig.json
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\bin\Debug\net8.0\Laba.dll
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\bin\Debug\net8.0\Laba.pdb
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.AssemblyInfoInputs.cache
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.AssemblyInfo.cs
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.csproj.CoreCompileInputs.cache
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.dll
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\refint\Laba.dll
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.pdb
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\Laba.genruntimeconfig.cache
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Laba\Laba\obj\Debug\net8.0\ref\Laba.dll
